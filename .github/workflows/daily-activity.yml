@@ -30,8 +30,8 @@ jobs:
 
       - name: Update daily activity (multiple commits)
         env:
-          MIN_COMMITS: "40"
-          MAX_COMMITS: "60"
+          MIN_COMMITS: "300"
+          MAX_COMMITS: "350"
         run: |
           # Jumlah commit acak per hari supaya kotak di graph makin gelap
           COUNT=$(shuf -i "${MIN_COMMITS}-${MAX_COMMITS}" -n 1)
